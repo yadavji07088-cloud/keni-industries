@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Keni Industries | Manufacturing Excellence</title>
+<meta name="description" content="Keni Industries Pvt. Ltd. - Industrial packaging and polymer solutions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Inter,sans-serif;background:#f7f9fc;color:#142033}
+:root{--blue:#0759d4;--dark:#07182d;--light:#eaf2ff}
+nav{height:82px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:#fff;position:sticky;top:0;z-index:10;box-shadow:0 3px 20px #00152b0b}
+.logo{font-size:23px;font-weight:900;color:var(--dark);letter-spacing:-1px}
+.logo span{color:var(--blue)}
+.links{display:flex;gap:27px}
+.links a{text-decoration:none;color:#40516a;font-size:13px;font-weight:600}
+.links a:hover{color:var(--blue)}
+.navbtn,.btn{background:var(--blue);color:white;padding:14px 22px;border-radius:5px;text-decoration:none;font-size:13px;font-weight:700}
+.hero{min-height:620px;background:linear-gradient(90deg,#06172beF 0%,#06172bbf 50%,#06172b40 100%),url('https://images.unsplash.com/photo-1567789884554-0b844b597180?w=1800') center/cover;display:flex;align-items:center;padding:90px 9%;color:white}
+.hero-content{max-width:720px;animation:up 1s ease}
+.tag{color:#81b7ff;font-size:12px;font-weight:800;letter-spacing:3px;text-transform:uppercase}
+.hero h1{font-size:clamp(43px,7vw,78px);line-height:1.08;margin:25px 0;font-weight:900;letter-spacing:-3px}
+.hero h1 span{color:#65a5ff}
+.hero p{color:#d1dced;line-height:1.8;max-width:570px;font-size:15px;margin-bottom:35px}
+.btn{display:inline-block;padding:17px 27px}
+.btn.outline{background:transparent;border:1px solid #ffffff77;margin-left:10px}
+section{padding:95px 8%}
+.section-tag{color:var(--blue);font-size:11px;letter-spacing:3px;font-weight:800}
+h2{font-size:clamp(30px,4vw,43px);letter-spacing:-1.5px;margin:15px 0 20px;color:var(--dark)}
+.intro{max-width:650px;color:#66758a;line-height:1.9;font-size:14px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}
+.about-img{height:420px;border-radius:8px;background:url('https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=1000') center/cover}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:35px}
+.stat strong{font-size:30px;color:var(--blue);display:block}
+.stat small{color:#718096;font-size:11px}
+.dark{background:var(--dark);color:white}
+.dark h2{color:white}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.product{background:white;border-radius:7px;overflow:hidden;transition:.3s}
+.product:hover{transform:translateY(-8px);box-shadow:0 20px 35px #0003}
+.product img{width:100%;height:210px;object-fit:cover}
+.product div{padding:23px;color:var(--dark)}
+.product h3{font-size:17px;margin-bottom:10px}
+.product p{font-size:12px;color:#77849a;line-height:1.8}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;margin-top:40px}
+.feature{padding:28px;border:1px solid #e4eaf2;border-radius:7px;background:white}
+.feature .num{color:var(--blue);font-weight:900;font-size:25px}
+.feature h3{font-size:16px;margin:17px 0 10px}
+.feature p{font-size:12px;line-height:1.8;color:#718096}
+.cta{background:linear-gradient(110deg,#0759d4,#06377d);color:white;text-align:center}
+.cta h2{color:white}
+.cta p{color:#d5e5ff;margin:15px auto 30px;max-width:550px;font-size:14px;line-height:1.8}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+.contact-info p{margin:20px 0;color:#65758a;font-size:14px;line-height:1.8}
+form{display:grid;gap:14px}
+input,textarea{width:100%;padding:16px;border:1px solid #dce3ed;border-radius:5px;font:inherit;font-size:13px}
+textarea{height:120px;resize:vertical}
+button{border:0;cursor:pointer;font:inherit}
+footer{background:#041123;color:#aebdd0;padding:45px 8%;font-size:12px;line-height:2}
+.footer-inner{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+footer strong{color:white;font-size:20px}
+@keyframes up{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:800px){
+.links{display:none}
+nav{padding:0 5%}
+.hero{padding:80px 6%;min-height:570px}
+.hero h1{letter-spacing:-2px}
+section{padding:70px 6%}
+.about,.contact{grid-template-columns:1fr;gap:30px}
+.products,.feature-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:500px){
+.products,.feature-grid{grid-template-columns:1fr}
+.stats{gap:8px}
+.stat strong{font-size:23px}
+.navbtn{padding:12px;font-size:11px}
+.btn{padding:14px 17px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">KENI<span>.</span> INDUSTRIES</div>
+<div class="links">
+<a href="#home">HOME</a>
+<a href="#about">ABOUT</a>
+<a href="#products">SOLUTIONS</a>
+<a href="#quality">QUALITY</a>
+<a href="#contact">CONTACT</a>
+</div>
+<a href="#contact" class="navbtn">GET IN TOUCH ↗</a>
+</nav>
+
+<header class="hero" id="home">
+<div class="hero-content">
+<div class="tag">ENGINEERING THE FUTURE</div>
+<h1>Advanced Packaging.<br><span>Stronger Future.</span></h1>
+<p>Delivering innovative polymer and packaging solutions through modern manufacturing, quality-focused processes and a commitment to excellence.</p>
+<a href="#products" class="btn">EXPLORE SOLUTIONS ↗</a>
+<a href="#about" class="btn outline">ABOUT US</a>
+</div>
+</header>
+
+<section id="about">
+<div class="about">
+<div>
+<div class="section-tag">WHO WE ARE</div>
+<h2>Building Trust Through Manufacturing Excellence.</h2>
+<p class="intro">Keni Industries Pvt. Ltd. is presented here as a modern industrial packaging company. Our website showcases packaging solutions, manufacturing capabilities and a commitment to reliable business partnerships.</p>
+<div class="stats">
+<div class="stat"><strong>01</strong><small>QUALITY FIRST</small></div>
+<div class="stat"><strong>02</strong><small>INNOVATION</small></div>
+<div class="stat"><strong>03</strong><small>RELIABILITY</small></div>
+</div>
+</div>
+<div class="about-img"></div>
+</div>
+</section>
+
+<section class="dark" id="products">
+<div class="section-tag">OUR SOLUTIONS</div>
+<h2>Industrial Packaging Solutions</h2>
+<p class="intro">Explore our packaging product categories. Final product specifications should be confirmed with the company.</p>
+<div class="products">
+<div class="product">
+<img src="https://images.unsplash.com/photo-1605600659873-d808a13e4d9a?w=700" alt="Packaging materials">
+<div><h3>Polymer Films</h3><p>Flexible polymer film solutions for industrial packaging applications.</p></div>
+</div>
+<div class="product">
+<img src="https://images.unsplash.com/photo-1607166452427-7e4477079cb9?w=700" alt="Packaging bags">
+<div><h3>Packaging Bags</h3><p>Packaging formats designed for practical handling and protection.</p></div>
+</div>
+<div class="product">
+<img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=700" alt="Industrial packaging">
+<div><h3>Industrial Packaging</h3><p>Packaging solutions for different commercial and industrial needs.</p></div>
+</div>
+</div>
+</section>
+
+<section id="quality">
+<div class="section-tag">OUR APPROACH</div>
+<h2>What Defines Our Work</h2>
+<p class="intro">A professional approach built around dependable service and responsible manufacturing.</p>
+<div class="feature-grid">
+<div class="feature"><div class="num">01</div><h3>Quality Focus</h3><p>Attention to quality at every stage of the manufacturing process.</p></div>
+<div class="feature"><div class="num">02</div><h3>Modern Solutions</h3><p>Packaging solutions designed around evolving industry requirements.</p></div>
+<div class="feature"><div class="num">03</div><h3>Business Partnership</h3><p>Building professional relationships through communication and service.</p></div>
+</div>
+</section>
+
+<section class="cta">
+<div class="section-tag" style="color:#b9d7ff">LET'S WORK TOGETHER</div>
+<h2>Looking for the Right Packaging Partner?</h2>
+<p>Connect with our team to discuss your business requirements and packaging enquiries.</p>
+<a href="#contact" class="btn" style="background:white;color:#0759d4">CONTACT OUR TEAM ↗</a>
+</section>
+
+<section id="contact">
+<div class="contact">
+<div class="contact-info">
+<div class="section-tag">CONTACT US</div>
+<h2>Let's Start a Conversation.</h2>
+<p>For business enquiries, product information and partnership discussions, get in touch with us.</p>
+<p><strong>Company</strong><br>Keni Industries Pvt. Ltd.</p>
+<p><strong>Location</strong><br>Hapur, Uttar Pradesh, India</p>
+<p><strong>Address</strong><br>Plot C-39, MG Road Industrial Area, Phase 3, Hapur, Uttar Pradesh 245101</p>
+</div>
+<form id="enquiry">
+<input id="name" placeholder="Your Name" required>
+<input id="email" type="email" placeholder="Business Email" required>
+<input id="phone" placeholder="Phone Number">
+<textarea id="message" placeholder="Tell us about your requirements..." required></textarea>
+<button class="btn" type="submit">SEND ENQUIRY ↗</button>
+</form>
+</div>
+</section>
+
+<footer>
+<div class="footer-inner">
+<div><strong>KENI INDUSTRIES.</strong><br>Manufacturing Excellence. Business Confidence.</div>
+<div>Hapur, Uttar Pradesh, India<br>© 2026 Keni Industries. Website concept.</div>
+</div>
+</footer>
+
+<script>
+document.getElementById('enquiry').addEventListener('submit',function(e){
+e.preventDefault();
+const name=document.getElementById('name').value;
+const email=document.getElementById('email').value;
+const phone=document.getElementById('phone').value;
+const message=document.getElementById('message').value;
+const body=`Name: ${name}%0AEmail: ${email}%0APhone: ${phone}%0AEnquiry: ${message}`;
+window.location.href=`mailto:?subject=Business Enquiry - Keni Industries&body=${body}`;
+});
+</script>
+</body>
+</html>
